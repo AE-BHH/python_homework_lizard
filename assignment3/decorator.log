@@ -1,0 +1,15 @@
+function: say_hello
+positional parameters: none
+keyword parameters: none
+return: None
+
+function: args_func
+positional parameters: [4, 5, True]
+keyword parameters: none
+return: True
+
+function: empl_info
+positional parameters: none
+keyword parameters: {'id': 1, 'name': 'John', 'last_name': 'Smith', 'phone_number': '1234567890', 'email': 'johnsmith2025@gmial.com'}
+return: <function logger_decorator at 0x101077740>
+
