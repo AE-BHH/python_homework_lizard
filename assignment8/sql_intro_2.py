@@ -19,3 +19,4 @@ with sqlite3.connect("../db/lesson.db") as conn:
     print(df_sorted)
 
     df_sorted.to_csv("./order_summary.csv")
+    conn.close()

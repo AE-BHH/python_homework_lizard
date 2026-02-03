@@ -1,6 +1,7 @@
 import sqlite3
 
 
+# TASK 1: Create a New SQLite Database
 def create_db():
 
     try:
@@ -8,6 +9,8 @@ def create_db():
         with sqlite3.connect("../db/magazines.db") as conn:
             conn.execute("PRAGMA foreign_keys = 1")
             cursor = conn.cursor()
+
+            # Task 2: Define Database Structure
 
             cursor.execute(
                 """
@@ -57,6 +60,9 @@ def create_db():
     except sqlite3.Error as e:
         print(f"Something went wrong! {e}")
         return None
+
+
+# Task 3: Populate Tables with Data
 
 
 def add_publisher(cursor, name):
@@ -179,6 +185,9 @@ def populate_db(conn):
         print("Database populated successfully!")
     except sqlite3.IntegrityError as e:
         print(f"Something went wrong: {e}")
+
+
+# Task 4: Write SQL Queries
 
 
 def fetch_data(conn):
