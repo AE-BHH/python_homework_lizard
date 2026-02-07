@@ -1,0 +1,3 @@
+It was challenging at first especially navigating to the element that you need as a start point.
+Also, I had some hard time with the "owasp_top_10" that I needed to find a way to get the find the link and click it to take me to the next page and from there I start scraping the list. To approach that I studied and found that there are some helpful selectors that can help me to figure the first step. Trying some of those selenium selectors helped me to solve it.
+
