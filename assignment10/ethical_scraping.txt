@@ -1,0 +1,10 @@
+Wikipedia Robots.txt.
+
+Question 1: Which sections of the website are restricted for crawling?
+There are some sections in the website that are restricted for crawling like: /w/, /api/, /trap/, special/search pages,
+
+Question 2: Are there specific rules for certain user agents?
+Yes, there are many bots that are fully blocked like "Disallowed: /" but in the meantime there are some areas that are partially allowed and some are fully allowed.
+
+The reason that websites use robots.txt is that the website owner wants to specify that which sections fo their website is restricted and which sections are not so that the crawlers should be aware of it. Knowing the robots.txt helps the crawlers to follow the rules so that the website doesn't block them if they want to access to sections that are Disallowed.
+
